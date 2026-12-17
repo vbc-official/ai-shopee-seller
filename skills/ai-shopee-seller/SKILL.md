@@ -14,6 +14,8 @@ metadata:
 
 # AI Shopee Seller - Tối Ưu SEO, Mô Tả & Hình Ảnh Sản Phẩm Shopee
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Giúp chủ shop, nhà bán hàng cá nhân và vận hành thương hiệu trên Shopee tạo listing chuẩn thuật toán tìm kiếm Shopee, tăng tỷ lệ nhấp (CTR) và tỷ lệ chuyển đổi (CR) mà không vi phạm chính sách sàn.
 
 ## Khi nào kích hoạt (When to Use)
