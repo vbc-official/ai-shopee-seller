@@ -1,0 +1,18 @@
+{
+  "name": "ai-shopee-seller",
+  "displayName": "AI Shopee Seller (AI-22) — Tạo tiêu đề, mô tả và ảnh sản phẩm trên Shopee",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-shopee-seller",
+  "homepage": "https://github.com/vbc-official/ai-shopee-seller",
+  "description": "Tạo tiêu đề, mô tả và ảnh sản phẩm trên Shopee. Dành cho Chủ shop Shopee.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Người dùng cần đặt tên sản phẩm mới hoặc sửa tên sản phẩm cũ để lên top tìm kiếm tự nhiên (Shopee SEO)",
+    "Người dùng muốn viết lại phần mô tả sản phẩm dài dòng thành cấu trúc thuyết phục, rõ thông số và chính sách bảo hành",
+    "Người dùng cần lên brief/kịch bản chụp hoặc thiết kế 1 ảnh bìa + 9 ảnh chi tiết chuẩn Shopee Mall / Shop Yêu Thích"
+  ]
+}
