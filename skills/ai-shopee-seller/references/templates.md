@@ -1,4 +1,4 @@
-# Tài liệu tham chiếu & Mẫu ứng dụng — AI Shopee Seller
+# Tài liệu tham chiếu & Mẫu ứng dụng - AI Shopee Seller
 
 Tài liệu này cung cấp bộ mẫu copy-ready cho listing Shopee và một ví dụ thực tế hoàn chỉnh bằng tiếng Việt.
 
@@ -40,10 +40,10 @@ Tài liệu này cung cấp bộ mẫu copy-ready cho listing Shopee và một v
 | STT | Vị trí | Nội dung hình ảnh | Text chèn trên ảnh (≤7 từ) |
 | :---: | :--- | :--- | :--- |
 | 1 | Ảnh bìa | Sản phẩm góc 3/4 trên nền sáng + Khung viền shop | `[Tên SP] - Bảo hành [X] tháng` |
-| 2–3 | Ảnh USP | Cận cảnh chất liệu/chi tiết đắt giá nhất | `[Tính năng vượt trội]` |
-| 4–5 | Thông số | Ảnh đặt cạnh thước đo hoặc vật đối chiếu | `Kích thước thực tế [D x R x C]` |
-| 6–7 | Sử dụng | 3–4 bước sử dụng minh họa trực quan | `Dễ dàng sử dụng chỉ 3 bước` |
-| 8–9 | So sánh | Bảng đối chiếu Shop vs Hàng trôi nổi + Lifestyle | `Bền gấp 2 lần hàng thường` |
+| 2-3 | Ảnh USP | Cận cảnh chất liệu/chi tiết đắt giá nhất | `[Tính năng vượt trội]` |
+| 4-5 | Thông số | Ảnh đặt cạnh thước đo hoặc vật đối chiếu | `Kích thước thực tế [D x R x C]` |
+| 6-7 | Sử dụng | 3-4 bước sử dụng minh họa trực quan | `Dễ dàng sử dụng chỉ 3 bước` |
+| 8-9 | So sánh | Bảng đối chiếu Shop vs Hàng trôi nổi + Lifestyle | `Bền gấp 2 lần hàng thường` |
 | 10 | Đóng gói | Hộp carton 3 lớp, chống sốc, tem bảo hành | `Đóng gói cẩn thận - Đổi trả 15 ngày` |
 ```
 
@@ -52,9 +52,9 @@ Tài liệu này cung cấp bộ mẫu copy-ready cho listing Shopee và một v
 **Sản phẩm**: Bình giữ nhiệt Inox 316 thương hiệu *Lumina*, dung tích 800ml, có ống hút và quai xách, giữ lạnh 24h.
 
 ### A. 3 Phương án Tiêu đề SEO
-1. `Bình Giữ Nhiệt Lumina Inox 316 Dung Tích 800ml Giữ Lạnh 24H Có Ống Hút Và Quai Xách Tiện Lợi` *(93/120 ký tự — Ưu tiên từ khóa "Bình Giữ Nhiệt" đầu câu)*
-2. `Lumina Bình Giữ Nhiệt 800ml Inox 316 Cao Cấp Chống Gỉ Giữ Nhiệt Nóng Lạnh Kèm Ống Hút` *(86/120 ký tự — Phù hợp đẩy nhận diện thương hiệu)*
-3. `Bình Nước Giữ Nhiệt Lumina 800ml Inox 316 Cho Dân Văn Phòng Tập Gym Đựng Đá Cả Ngày` *(85/120 ký tự — Nhắm vào ngữ cảnh sử dụng)*
+1. `Bình Giữ Nhiệt Lumina Inox 316 Dung Tích 800ml Giữ Lạnh 24H Có Ống Hút Và Quai Xách Tiện Lợi` *(93/120 ký tự - Ưu tiên từ khóa "Bình Giữ Nhiệt" đầu câu)*
+2. `Lumina Bình Giữ Nhiệt 800ml Inox 316 Cao Cấp Chống Gỉ Giữ Nhiệt Nóng Lạnh Kèm Ống Hút` *(86/120 ký tự - Phù hợp đẩy nhận diện thương hiệu)*
+3. `Bình Nước Giữ Nhiệt Lumina 800ml Inox 316 Cho Dân Văn Phòng Tập Gym Đựng Đá Cả Ngày` *(85/120 ký tự - Nhắm vào ngữ cảnh sử dụng)*
 
 ### B. Mô tả sản phẩm (Tóm tắt chuẩn 5 phần)
 > Mang đá đi làm từ sáng đến tối vẫn mát lạnh sảng khoái! Bình giữ nhiệt Lumina 800ml Inox 316 giúp bạn uống đủ nước mỗi ngày mà không lo đọng sương làm ướt bàn làm việc hay túi xách.
