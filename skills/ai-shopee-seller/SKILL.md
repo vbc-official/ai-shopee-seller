@@ -1,7 +1,7 @@
 ---
 name: ai-shopee-seller
 description: >-
-  Use when applying AI Shopee Seller: Tối ưu hóa gian hàng Shopee toàn diện gồm tiêu đề chuẩn SEO (≤120 ký tự), mô tả sản phẩm 5 phần tăng chuyển đổi, bộ 10 ảnh chuẩn Shopee Mall/Shop Yêu Thích và chiến lược giá combo/flash sale.
+  Use when you need to create Shopee SEO titles, descriptions, and product visuals | Kích hoạt khi cần tạo tiêu đề, mô tả và ảnh sản phẩm trên Shopee.
 ---
 
 # AI Shopee Seller - Tối Ưu SEO, Mô Tả & Hình Ảnh Sản Phẩm Shopee

@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-shopee-seller",
   "homepage": "https://github.com/vbc-official",
-  "description": "Create Shopee SEO titles, descriptions, and product visuals. Tạo tiêu đề, mô tả và ảnh sản phẩm trên Shopee. Target: Shopee Sellers / Chủ shop Shopee.",
+  "description": "Create Shopee SEO titles, descriptions, and product visuals | Tạo tiêu đề, mô tả và ảnh sản phẩm trên Shopee",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng cần đặt tên sản phẩm mới hoặc sửa tên sản phẩm cũ để lên top tìm kiếm tự nhiên (Shopee SEO)",

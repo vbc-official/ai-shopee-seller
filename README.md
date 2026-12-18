@@ -57,6 +57,14 @@ Copy `skills/ai-shopee-seller/` into `~/.gemini/config/skills/`, `~/.claude/skil
 - *"Người dùng muốn viết lại phần mô tả sản phẩm dài dòng thành cấu trúc thuyết phục, rõ thông số và chính sách bảo hành"*
 - *"Người dùng cần lên brief/kịch bản chụp hoặc thiết kế 1 ảnh bìa + 9 ảnh chi tiết chuẩn Shopee Mall / Shop Yêu Thích"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Create Shopee SEO titles, descriptions, and product visuals
+- **Target Audience:** Shopee Sellers
+- **Operating Manual:** See [skills/ai-shopee-seller/SKILL.md](./skills/ai-shopee-seller/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-shopee-seller to create Shopee SEO titles, descriptions, and product visuals."*
+
 ---
 
 ## License / Giấy phép
