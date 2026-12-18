@@ -1,15 +1,7 @@
 ---
 name: ai-shopee-seller
-description: Tối ưu hóa gian hàng Shopee toàn diện gồm tiêu đề chuẩn SEO (≤120 ký tự), mô tả sản phẩm 5 phần tăng chuyển đổi, bộ 10 ảnh chuẩn Shopee Mall/Shop Yêu Thích và chiến lược giá combo/flash sale.
-metadata:
-  code: AI-22
-  title: "AI Shopee Seller"
-  group: "Việt Nam"
-  priority: 9
-  target_users: "Chủ shop Shopee"
-  score: null
-  menu_categories: ["Trending", "E-commerce", "Made for Vietnam"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Shopee Seller: Tối ưu hóa gian hàng Shopee toàn diện gồm tiêu đề chuẩn SEO (≤120 ký tự), mô tả sản phẩm 5 phần tăng chuyển đổi, bộ 10 ảnh chuẩn Shopee Mall/Shop Yêu Thích và chiến lược giá combo/flash sale.
 ---
 
 # AI Shopee Seller - Tối Ưu SEO, Mô Tả & Hình Ảnh Sản Phẩm Shopee
